@@ -1,4 +1,10 @@
+#
+# .gitignore
+#
+
 *~
+*.tmp
+*.bak
 *.pyc
 new_feed.zip
 transitfeedcrash.txt
